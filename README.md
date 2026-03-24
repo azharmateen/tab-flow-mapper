@@ -1,5 +1,8 @@
 # tab-flow-mapper
 
+[![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-blue?logo=anthropic&logoColor=white)](https://claude.ai/code)
+
+
 Run headless browser to map keyboard focus order and find accessibility traps.
 
 Press Tab through your entire page automatically, recording every focused element, detecting keyboard traps, missing focus indicators, and focus order issues. Get a visual HTML report showing arrows between elements in tab order.
